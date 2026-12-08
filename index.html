@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- ============================================================
+     CONFIGURACIÓN RÁPIDA — cambia SOLO estas dos variables
+     ============================================================ -->
+<script>
+  var CONTRACT_ADDRESS = "8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump";
+  var BUY_BASE_URL     = "https://pump.fun/coin/";
+  var BUY_URL          = BUY_BASE_URL + CONTRACT_ADDRESS;
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Two Hearts ($2H) — Two Hearts, One Soul on Solana</title>
@@ -105,7 +113,7 @@ tailwind.config = {
         <button class="lang-btn px-2 sm:px-2.5 py-1 rounded-full" data-lang="ru">RU</button>
         <button class="lang-btn px-2 sm:px-2.5 py-1 rounded-full" data-lang="zh">中文</button>
       </div>
-      <a href="https://pump.fun/coin/8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump" target="_blank" rel="noopener noreferrer"
+      <a href="#" data-buy target="_blank" rel="noopener noreferrer"
          class="btn bg-rose2h text-white text-xs sm:text-sm font-semibold px-3 sm:px-5 py-2 rounded-full shadow-md shadow-rose-200 hover:bg-[#b53f63]" data-i18n="nav_buy">Buy $2H</a>
     </div>
   </div>
@@ -125,13 +133,13 @@ tailwind.config = {
     <div class="mt-9 max-w-2xl mx-auto bg-white border border-rose-200 rounded-2xl p-4 shadow-sm">
       <p class="text-xs font-semibold uppercase tracking-wider text-rose2h mb-2" data-i18n="ca_label">Official Contract Address (CA)</p>
       <div class="flex flex-col sm:flex-row items-stretch gap-3">
-        <code id="caText" class="flex-1 min-w-0 break-all text-[13px] sm:text-sm bg-cream rounded-xl px-3 py-3 text-left select-all">8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump</code>
+        <code id="caText" data-ca class="flex-1 min-w-0 break-all text-[13px] sm:text-sm bg-cream rounded-xl px-3 py-3 text-left select-all"></code>
         <button id="copyBtn" class="btn bg-ink text-white text-sm font-semibold px-5 py-3 rounded-xl hover:bg-rose2h whitespace-nowrap" data-i18n="copy">Copy CA</button>
       </div>
     </div>
 
     <div class="mt-7 flex flex-col sm:flex-row gap-3 justify-center">
-      <a href="https://pump.fun/coin/8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump" target="_blank" rel="noopener noreferrer"
+      <a href="#" data-buy target="_blank" rel="noopener noreferrer"
          class="btn bg-rose2h text-white font-semibold px-8 py-3.5 rounded-full shadow-lg shadow-rose-200 hover:bg-[#b53f63]" data-i18n="cta_buy">Buy on pump.fun</a>
       <a href="https://t.me/Two_Hearts_2H" target="_blank" rel="noopener noreferrer"
          class="btn bg-white text-rose2h font-semibold px-8 py-3.5 rounded-full border-2 border-rose2h hover:bg-rose2h hover:text-white" data-i18n="cta_tg">Join Telegram</a>
@@ -238,8 +246,8 @@ tailwind.config = {
         <div class="font-display text-5xl font-bold text-rose2h/30">03</div>
         <h3 class="font-display font-semibold text-xl mt-2" data-i18n="s3_t">Go to pump.fun and share your $2H</h3>
         <p class="mt-2 text-ink/70 leading-relaxed" data-i18n="s3_d">Open pump.fun, paste the CA below, swap SOL for $2H and share it with your special person.</p>
-        <code class="block mt-4 break-all text-[11px] bg-cream rounded-lg px-3 py-2">8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump</code>
-        <a href="https://pump.fun/coin/8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-sm font-semibold text-rose2h hover:underline" data-i18n="cta_buy">Buy on pump.fun</a>
+        <code data-ca class="block mt-4 break-all text-[11px] bg-cream rounded-lg px-3 py-2"></code>
+        <a href="#" data-buy target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-sm font-semibold text-rose2h hover:underline" data-i18n="cta_buy">Buy on pump.fun</a>
       </div>
     </div>
   </div>
@@ -279,11 +287,11 @@ tailwind.config = {
 
 <!-- FOOTER -->
 <footer class="bg-ink text-white/80 py-12">
-  <div class="max-w-5xl mx-auto px-4 text-center">
+    <div class="max-w-5xl mx-auto px-4 text-center">
     <svg class="mx-auto w-14 h-auto" viewBox="0 0 200 150" aria-hidden="true" style="--halo:#1F1F24"><use href="#logo2h"/></svg>
     <p class="mt-4 text-sm max-w-2xl mx-auto leading-relaxed" data-i18n="foot_disc">$2H is a community-driven memecoin with no intrinsic value or expectation of financial return. It is for entertainment and community purposes only. Not financial advice. Do your own research and never invest more than you can afford to lose.</p>
     <div class="mt-6 flex justify-center gap-6 text-sm font-semibold">
-      <a class="hover:text-rose-300 transition-colors" href="https://pump.fun/coin/8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump" target="_blank" rel="noopener noreferrer">pump.fun</a>
+      <a class="hover:text-rose-300 transition-colors" href="#" data-buy target="_blank" rel="noopener noreferrer">pump.fun</a>
       <a class="hover:text-rose-300 transition-colors" href="https://t.me/Two_Hearts_2H" target="_blank" rel="noopener noreferrer">Telegram</a>
     </div>
     <p class="mt-6 text-xs text-white/50"><span data-i18n="foot_rights">© 2026 Two Hearts ($2H). All rights reserved.</span></p>
@@ -294,8 +302,7 @@ tailwind.config = {
 (function () {
   'use strict';
 
-  var CA = '8JqBxMXkiM2fDuTNvabxQb4pdk7vYZRWMygjNR31pump';
-  var BUY_URL = 'https://pump.fun/coin/' + CA;
+  var CA = CONTRACT_ADDRESS;
   var HEART_PATH = 'M68 125C20 90 10 50 32 32C48 20 62 28 68 40C74 28 88 20 104 32C126 50 116 90 68 125Z';
 
   var T = {
@@ -643,6 +650,10 @@ tailwind.config = {
     }, { threshold: 0.12 });
     items.forEach(function (i) { io.observe(i); });
   })();
+
+  /* Inject contract address and buy link from the config variables */
+  document.querySelectorAll('[data-ca]').forEach(function (el) { el.textContent = CONTRACT_ADDRESS; });
+  document.querySelectorAll('[data-buy]').forEach(function (el) { el.setAttribute('href', BUY_URL); });
 
   applyLang(lang);
 })();
